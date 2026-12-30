@@ -124,7 +124,7 @@ footer{color:var(--muted);font-size:12px;margin:20px 2px}.card-feedback{border-t
 <body>
 <header>
   <div class="header-inner">
-    <h1>English Grammar Toolkit <span class="version">v2026.1.101</span></h1>
+    <h1>English Grammar Toolkit <span class="version">v2026.1.102</span></h1>
     <div class="header-tools"><div class="language-switch" role="group" aria-label="Choose language"><button type="button" class="language-button is-active" id="lang-en" aria-pressed="true" aria-label="English">🇬🇧</button><button type="button" class="language-button" id="lang-it" aria-pressed="false" aria-label="Italiano">🇮🇹</button></div></div>
   </div>
 </header>
@@ -1141,7 +1141,19 @@ document.addEventListener('toggle', event => {
   if (label) label.textContent = detail.open ? ui[language].less : ui[language].more;
 }, true);
 
-function syncCardDisclosure(){const desktop=window.matchMedia('(min-width: 601px)').matches;document.querySelectorAll('.card').forEach(card=>{if(desktop)card.open=true;else card.open=false;});}
+// Keep mobile card disclosures under the user's control. Mobile browsers can
+// fire resize events while the browser chrome expands/collapses during scrolling;
+// only reset card state when crossing the desktop/mobile breakpoint.
+let lastCardDisclosureDesktop = window.matchMedia('(min-width: 601px)').matches;
+function syncCardDisclosure(){
+  const desktop = window.matchMedia('(min-width: 601px)').matches;
+  if (desktop) {
+    document.querySelectorAll('.card').forEach(card => { card.open = true; });
+  } else if (lastCardDisclosureDesktop) {
+    document.querySelectorAll('.card').forEach(card => { card.open = false; });
+  }
+  lastCardDisclosureDesktop = desktop;
+}
 // Su desktop le schede restano sempre aperte: il click sull'intestazione
 // non deve attivare il comportamento nativo di chiusura di <details>.
 results.addEventListener('click', event => {
