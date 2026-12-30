@@ -1076,6 +1076,7 @@ document.getElementById('modal-content-root').addEventListener('click', event =>
 // ============================================================
 // LANGUAGE, TABS AND RESPONSIVE DISCLOSURES
 // ============================================================
+let lastCardDisclosureDesktop = window.matchMedia('(min-width: 601px)').matches;
 function applyLanguage(nextLanguage) {
   language = nextLanguage === 'it' ? 'it' : 'en';
   const t = ui[language];
@@ -1161,7 +1162,6 @@ results.addEventListener('click', event => {
 }, true);
 window.addEventListener('resize',syncCardDisclosure);
 
-let lastCardDisclosureDesktop = window.matchMedia('(min-width: 601px)').matches;
 const controls = {
   search: document.getElementById('search'),
   time: document.getElementById('time'),
