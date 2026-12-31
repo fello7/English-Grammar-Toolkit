@@ -124,7 +124,7 @@ footer{color:var(--muted);font-size:12px;margin:20px 2px}.card-feedback{border-t
 <body>
 <header>
   <div class="header-inner">
-    <h1>English Grammar Toolkit <span class="version">v2026.1.107</span></h1>
+    <h1>English Grammar Toolkit <span class="version">v2026.1.108</span></h1>
     <div class="header-tools"><div class="language-switch" role="group" aria-label="Choose language"><button type="button" class="language-button is-active" id="lang-en" aria-pressed="true" aria-label="English">🇬🇧</button><button type="button" class="language-button" id="lang-it" aria-pressed="false" aria-label="Italiano">🇮🇹</button></div></div>
   </div>
 </header>
@@ -267,7 +267,7 @@ footer{color:var(--muted);font-size:12px;margin:20px 2px}.card-feedback{border-t
 <section class="topic-panel" id="panel-structures" role="tabpanel" aria-labelledby="tab-structures" hidden>
   <div id="phrasal-content-root"></div>
 </section>
-<div class="site-note"><p><strong>Nota e ringraziamenti.</strong> English Grammar Toolkit è uno strumento personale di consultazione, ripasso e approfondimento della grammatica inglese. I contenuti sono stati riorganizzati e integrati a partire da materiali didattici e appunti personali. Non sostituisce le lezioni, i libri di testo né i materiali didattici originali.</p><p>Un ringraziamento a <strong>teacher Matteo</strong> e a <strong>Cassetto Culturale</strong> per le lezioni, la chiarezza delle spiegazioni e gli spunti che mi hanno aiutato nella realizzazione di questo progetto.</p><p>Hai notato un errore o hai un suggerimento? <a href="mailto:felletti.francesco@gmail.com">Scrivimi.</a></p><div class="credit-signature"><span class="credit-label">Credit</span><a href="mailto:felletti.francesco@gmail.com">Francesco Felletti</a></div></div>
+<div class="site-note"><p><strong>Nota e ringraziamenti.</strong> English Grammar Toolkit è uno strumento personale di consultazione, ripasso e approfondimento di alcuni aspetti della grammatica inglese. I contenuti sono stati riorganizzati e integrati a partire da materiali didattici e appunti personali. Non sostituisce le lezioni, i libri di testo né i materiali didattici originali.</p><p>Un ringraziamento a <strong>teacher Matteo</strong> e <strong>Cassetto Culturale</strong> per le lezioni, la chiarezza delle spiegazioni e gli spunti che mi hanno aiutato nella realizzazione di questo progetto.</p><p>Hai notato un errore o hai un suggerimento? <a href="mailto:felletti.francesco@gmail.com">Scrivimi.</a></p><div class="credit-signature"><span class="credit-label">Credit</span><a href="mailto:felletti.francesco@gmail.com">Francesco Felletti</a></div></div>
 </main>
 
 
@@ -840,7 +840,7 @@ const ui = {
     structure:"Struttura", uses:"Quando si usa", signals:"Indicatori temporali", more:"Approfondisci", less:"Mostra meno", filterSearch:"Filtri e ricerca", usefulNote:"Nota utile", forms:"Forme verbali", example:"Esempio", showExample:"Mostra un esempio in inglese", toBeForms:"Forme del verbo to be", toBeTitle:"Il verbo to be",
     modalIntro:"Questa sezione sarà dedicata ai verbi modali: capacità, possibilità, obbligo, consiglio, deduzione e richieste cortesi.", inPreparation:"In preparazione.",
     structuresIntro:"Questa sezione sarà dedicata ai phrasal verbs: combinazioni di un verbo con una o più particelle che creano un significato diverso da quello del verbo da solo.",
-    noteTitle:"Nota e ringraziamenti.", noteText:"English Grammar Toolkit è uno strumento personale di consultazione, ripasso e approfondimento della grammatica inglese. I contenuti sono stati riorganizzati e integrati a partire da materiali didattici e appunti personali. Non sostituisce le lezioni, i libri di testo né i materiali didattici originali.", thanks:"Un ringraziamento a", thanksText:"per le lezioni, la chiarezza delle spiegazioni e gli spunti che mi hanno aiutato nella realizzazione di questo progetto.", feedback:"Hai notato un errore o hai un suggerimento?", write:"Scrivimi.", italianEquivalent:"In italiano"
+    noteTitle:"Nota e ringraziamenti.", noteText:"English Grammar Toolkit è uno strumento personale di consultazione, ripasso e approfondimento di alcuni aspetti della grammatica inglese. I contenuti sono stati riorganizzati e integrati a partire da materiali didattici e appunti personali. Non sostituisce le lezioni, i libri di testo né i materiali didattici originali.", thanks:"Un ringraziamento a", thanksText:"per le lezioni, la chiarezza delle spiegazioni e gli spunti che mi hanno aiutato nella realizzazione di questo progetto.", feedback:"Hai notato un errore o hai un suggerimento?", write:"Scrivimi.", italianEquivalent:"In italiano"
   }
 };
 const functionLabelGroups = [
@@ -1110,7 +1110,7 @@ function applyLanguage(nextLanguage) {
   const phrasalRoot=document.getElementById('phrasal-content-root');
   if(phrasalRoot){phrasalRoot.innerHTML=renderPhrasalSection();applyPhrasalFilters();}
   const note=document.querySelector('.site-note');
-  if(note)note.innerHTML=`<p><strong>${t.noteTitle}</strong> ${t.noteText}</p><p>${t.thanks} <strong>teacher Matteo</strong> and <strong>Cassetto Culturale</strong> ${t.thanksText}</p><p>${t.feedback} <a href="mailto:felletti.francesco@gmail.com">${t.write}</a></p><div class="credit-signature"><span class="credit-label">Credit</span><a href="mailto:felletti.francesco@gmail.com">Francesco Felletti</a></div>`;
+  if(note)note.innerHTML=`<p><strong>${t.noteTitle}</strong> ${t.noteText}</p><p>${t.thanks} <strong>teacher Matteo</strong> ${language==='it'?'e':'and'} <strong>Cassetto Culturale</strong> ${t.thanksText}</p><p>${t.feedback} <a href="mailto:felletti.francesco@gmail.com">${t.write}</a></p><div class="credit-signature"><span class="credit-label">Credit</span><a href="mailto:felletti.francesco@gmail.com">Francesco Felletti</a></div>`;
   results.innerHTML=data.map(card).join('');
   syncCardDisclosure();
   apply();
