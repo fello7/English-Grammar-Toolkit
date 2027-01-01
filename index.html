@@ -111,7 +111,6 @@ footer{color:var(--muted);font-size:12px;margin:20px 2px}.card-feedback{border-t
 .phrasal-card{border-top:4px solid #32966b}.phrasal-card .phrasal-meaning{font-weight:600;color:#344054;margin:5px 0 8px}
 .phrasal-card .phrasal-examples{margin:5px 0 10px;padding-left:21px;color:#344054}
 .phrasal-card .phrasal-examples li{margin:6px 0;line-height:1.45}
-.separable-label{display:inline-block;margin-left:6px;padding:2px 6px;border-radius:5px;background:#eef1ff;color:#344fba;font-size:10px;font-weight:750;letter-spacing:.02em;vertical-align:middle;white-space:nowrap}
 .phrasal-card .phrasal-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}.phrasal-card .phrasal-tags .tag{font-size:10px;padding:3px 8px}.phrasal-card .phrasal-tags .tag-category{background:#eaf5ef;color:#176443}.phrasal-card .phrasal-tags .tag-kind{background:#f2f4f7;color:#475467}.phrasal-card .phrasal-tags .tag-pattern{background:#eef1ff;color:#344fba}
  .phrasal-count{display:block;margin:10px 0 0;color:var(--muted);font-size:13px;text-align:center}.phrasal-empty{padding:35px;text-align:center;color:var(--muted);background:#fff;border:1px dashed #ccd3e1;border-radius:14px}
 @media(max-width:1050px){.phrasal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -126,7 +125,7 @@ footer{color:var(--muted);font-size:12px;margin:20px 2px}.card-feedback{border-t
 <body>
 <header>
   <div class="header-inner">
-    <h1>English Grammar Toolkit <span class="version">v2026.1.112</span></h1>
+    <h1>English Grammar Toolkit <span class="version">v2026.1.113</span></h1>
     <div class="header-tools"><div class="language-switch" role="group" aria-label="Choose language"><button type="button" class="language-button is-active" id="lang-en" aria-pressed="true" aria-label="English">🇬🇧</button><button type="button" class="language-button" id="lang-it" aria-pressed="false" aria-label="Italiano">🇮🇹</button></div></div>
   </div>
 </header>
@@ -909,47 +908,6 @@ let phrasalCategoryFilter='all', phrasalKindFilter='all', phrasalSearchText='';
 // PHRASAL VERBS: RENDERING AND FILTERS
 // ============================================================
 const separableExamples={"wake up":"Can you wake me up before six tomorrow?","sit down":"The teacher sat the students down before the lesson.","find out":"We finally found the answer out.","point out":"She pointed the mistake out in the report.","bring up":"He brought the subject up during the meeting.","call back":"I'll call you back after lunch.","make up":"She made the whole story up.","talk over":"Let's talk the proposal over tomorrow.","set up":"They set the new system up yesterday.","take over":"She took the department over last year.","put off":"We put the meeting off until Friday.","work out":"I worked the answer out after a few minutes.","hand in":"Please hand your assignment in by Friday.","fill in":"Please fill the form in before you leave.","pick up":"I picked my brother up at the station.","drop off":"Can you drop the parcel off at the post office?","turn around":"The new manager turned the company around.","give up":"He gave the habit up last year.","carry out":"The team carried the tests out carefully.","break down":"Let's break the task down into smaller steps.","sort out":"I'll sort the problem out this afternoon.","figure out":"We figured the answer out together.","turn down":"She turned the invitation down politely.","turn on":"Could you turn the lights on, please?","turn off":"Please turn the computer off before you leave.","put on":"He put his jacket on before going outside.","take off":"He took his coat off as soon as he came inside.","throw away":"Don't throw those old papers away.","put away":"Please put your toys away before dinner.","clean up":"We cleaned the kitchen up after dinner.","let in":"She opened the door and let the dog in."};
-const separableExampleTexts = new Set([
- "My alarm wakes me up every morning.",
- "I need to wake my son up at seven tomorrow.",
- "The manager sat me down to discuss the problem.",
- "I don’t want to bring it up again.",
- "I’m busy now. Can I call you back later?",
- "The doctor called me back this afternoon.",
- "I'll call you back as soon as I finish this meeting.",
- "Let’s talk it over before making a decision.",
- "I need to talk the proposal over with my team.",
- "Let's talk it over before making a decision.",
- "Don’t put it off until tomorrow.",
- "I can’t work it out.",
- "I handed it in yesterday.",
- "You can fill it in online.",
- "I’ll pick you up at the station.",
- "Can you pick me up outside the station?",
- "I can drop you off near the station.",
- "The new manager turned the company around.",
- "Let's break the task down into smaller steps.",
- "Don’t worry. I’ll sort it out.",
- "We finally figured it out.",
- "Don't worry; we'll figure it out together.",
- "I can’t believe she turned it down.",
- "The TV is off. Turn it on.",
- "Could you turn the computer on, please?",
- "She put her shoes on.",
- "Please take your shoes off before coming in.",
- "I threw it away by mistake.",
- "Please put your toys away.",
- "I put them away in the cupboard.",
- "Please put your clothes away when you're finished.",
- "The children cleaned it up after lunch.",
- "It’s cold outside. Let the dog in.",
- "She opened the door and let me in."
-]);
-function renderPhrasalExample(example, explicitlySeparable=false) {
- const label = explicitlySeparable || separableExampleTexts.has(example)
-  ? ' <span class="separable-label">Separable</span>' : '';
- return esc(example) + label;
-}
 function renderPhrasalSection() {
  const it=language==='it';
  const L=it?{intro:'Una raccolta dei phrasal verbs e delle espressioni verbali più utili nell’inglese quotidiano. Ogni scheda presenta significato, esempi e comportamento grammaticale. Le classificazioni seguono l’uso grammaticale più comune; alcuni testi di riferimento possono adottare etichette leggermente diverse.',category:'In quale ambito?',kind:'Tipo di costruzione',allCategories:'Tutte le categorie',allKinds:'Tutti i tipi',search:'Ricerca libera',placeholder:'Cerca un phrasal verb, un significato o un esempio…',or:'OPPURE',searchActive:'La ricerca libera è attiva: i filtri sono temporaneamente sospesi. Cancella il testo per riutilizzarli.',structure:'Struttura e classificazione',meaning:'Significato',uses:'Quando si usa',examples:'Esempi',more:'Approfondisci',less:'Mostra meno',count:(a,b)=>`${a} di ${b} schede visualizzate`,empty:'Nessuna scheda corrisponde alla ricerca o ai filtri selezionati.',cats:{daily:'Quotidianità e routine',communication:'Comunicazione e relazioni',work:'Lavoro e organizzazione',travel:'Spostamenti e viaggi',problems:'Problemi e decisioni',home:'Casa e oggetti'},kinds:{'Phrasal verb':'Verbo frasale (verbo + particella)','Prepositional verb':'Verbo preposizionale (verbo + preposizione)','Phrasal-prepositional verb':'Verbo frasale-preposizionale (verbo + particella + preposizione)'}}:{intro:'A practical collection of useful phrasal verbs and verb expressions for everyday English. Each card covers meaning, examples and grammatical behaviour. Classifications follow common grammatical usage; some reference books may use slightly different labels.',category:'Which area?',kind:'Type of construction',allCategories:'All categories',allKinds:'All types',search:'Free-text search',placeholder:'Search for a phrasal verb, meaning or example…',or:'OR',searchActive:'Free-text search is active: filters are temporarily suspended. Clear the text to use them again.',structure:'Structure and classification',meaning:'Meaning',uses:'When to use it',examples:'Examples',more:'More details',less:'Less details',count:(a,b)=>`${a} of ${b} cards displayed`,empty:'No cards match your search or selected filters.',cats:{daily:'Daily life and routines',communication:'Communication and relationships',work:'Work and organisation',travel:'Travel and movement',problems:'Problems and decisions',home:'Home and objects'},kinds:{'Phrasal verb':'Phrasal verb (verb + particle)','Prepositional verb':'Prepositional verb (verb + preposition)','Phrasal-prepositional verb':'Phrasal-prepositional verb (verb + particle + preposition)'},};
@@ -960,7 +918,7 @@ function renderPhrasalSection() {
  const searchable=normalize([e.name,e.it,e.category,L.cats[e.category],e.kind,e.pattern,e.transitivity,e.meaning_en,e.meaning_it,e.structure,e.example1,e.example1_it,e.example2,e.example2_it,e.example3,e.example3_it].join(' '));
  const kindLabel=L.kinds[e.kind]||e.kind;
   const tags=[{text:L.cats[e.category],cls:'tag-category'},{text:kindLabel,cls:'tag-kind'}];
- return `<details class="card modal-card phrasal-card" data-phrasal-category="${e.category}" data-phrasal-kind="${esc(e.kind)}" data-phrasal-search="${esc(searchable)}"><summary><div class="cardhead"><div class="card-title-group"><div class="title-line"><h2>${esc(e.name.toUpperCase())}</h2></div><div class="classification-values phrasal-tags">${tags.map(x=>`<span class="tag ${x.cls}">${esc(x.text)}</span>`).join('')}</div></div></div></summary><div class="cardbody"><h3>${L.meaning}</h3><p class="phrasal-meaning">${esc(meaning)}</p><h3>${L.examples}</h3><ul class="phrasal-examples">${[e.example1,e.example2,e.example3].map(x=>`<li>${renderPhrasalExample(x)}</li>`).join('')}</ul>${separableExamples[e.name]?`<div class="phrasal-alternative"><div class="phrasal-alternative-label">${it?'Un’altra costruzione possibile':'Another possible construction'}</div><div class="phrasal-alternative-example">${renderPhrasalExample(separableExamples[e.name],true)}</div><span class="rule-help"><button type="button" class="rule-help-trigger" aria-label="${it?'Spiegazione della costruzione':'Construction explanation'}">?</button><span class="rule-popover" role="tooltip"><strong>${it?'Perché questa forma?':'Why this form?'}</strong>${it?'Con alcuni phrasal verbs separabili, il complemento può essere collocato tra il verbo e la particella. Se il complemento è un pronome, deve stare in mezzo.':'With some separable phrasal verbs, the object can go between the verb and the particle. If the object is a pronoun, it must go in the middle.'}</span></span></div>`:''}</div></details>`;
+ return `<details class="card modal-card phrasal-card" data-phrasal-category="${e.category}" data-phrasal-kind="${esc(e.kind)}" data-phrasal-search="${esc(searchable)}"><summary><div class="cardhead"><div class="card-title-group"><div class="title-line"><h2>${esc(e.name.toUpperCase())}</h2></div><div class="classification-values phrasal-tags">${tags.map(x=>`<span class="tag ${x.cls}">${esc(x.text)}</span>`).join('')}</div></div></div></summary><div class="cardbody"><h3>${L.meaning}</h3><p class="phrasal-meaning">${esc(meaning)}</p><h3>${L.examples}</h3><ul class="phrasal-examples"><li>${esc(e.example1)}</li><li>${esc(e.example2)}</li><li>${esc(e.example3)}</li></ul>${separableExamples[e.name]?`<div class="phrasal-alternative"><div class="phrasal-alternative-label">${it?'Un’altra costruzione possibile':'Another possible construction'}</div><div class="phrasal-alternative-example">${esc(separableExamples[e.name])}</div><span class="rule-help"><button type="button" class="rule-help-trigger" aria-label="${it?'Spiegazione della costruzione':'Construction explanation'}">?</button><span class="rule-popover" role="tooltip"><strong>${it?'Perché questa forma?':'Why this form?'}</strong>${it?'Con alcuni phrasal verbs separabili, il complemento può essere collocato tra il verbo e la particella. Se il complemento è un pronome, deve stare in mezzo.':'With some separable phrasal verbs, the object can go between the verb and the particle. If the object is a pronoun, it must go in the middle.'}</span></span></div>`:''}</div></details>`;
  }).join(''); return `<section class="modal-group" data-phrasal-group="${cat}"><div class="phrasal-grid">${cards}</div></section>`;}).join('');
  return `<div class="modal-content"><section class="toolbar modal-toolbar phrasal-toolbar"><details class="filter-disclosure toolbar-disclosure" id="phrasal-filter-disclosure"><summary><span>${it?'Filtri e ricerca':'Filters and search'}</span><span aria-hidden="true">⌄</span></summary><div class="toolbar-layout"><div class="phrasal-filters"><div class="filter-group filter-category"><label for="phrasal-category">${L.category}</label><select id="phrasal-category"><option value="all">${L.allCategories}</option>${catOpts}</select></div><div class="filter-group filter-kind"><label for="phrasal-kind">${L.kind}</label><select id="phrasal-kind"><option value="all">${L.allKinds}</option>${kindOpts}</select></div></div><div class="search-separator" aria-hidden="true"><span>${L.or}</span></div><div class="search-field"><label for="phrasal-search">${L.search}</label><input id="phrasal-search" type="search" placeholder="${L.placeholder}" autocomplete="off" value="${esc(phrasalSearchText)}"></div></div><p class="phrasal-count" id="phrasal-count"></p><p class="modal-search-note" id="phrasal-filter-note">${L.searchActive}</p></details></section><div id="phrasal-results">${groups}</div><p class="phrasal-empty" id="phrasal-empty" hidden>${L.empty}</p></div>`;
 }
