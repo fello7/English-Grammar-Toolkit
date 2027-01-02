@@ -5,6 +5,12 @@ Il progetto usa una numerazione progressiva nel formato `v2027.1.N`.
 
 ## [Unreleased] — branch `development`
 
+## v2027.1.9 — produzione
+
+- Rimossa l'altezza massima e lo scorrimento interno dai tooltip: l'altezza ora segue il contenuto e non viene mostrata alcuna barra di scorrimento.
+- Mantenuto il posizionamento dinamico sopra o sotto l'icona e l'allineamento entro i margini orizzontali della finestra.
+- Verificata la sintassi JavaScript e la coerenza tra `index.html` e file HTML versionato. Il test visuale completo in browser reale resta da eseguire.
+
 ## v2027.1.8 — produzione
 
 - Ridotti gli equivalenti italiani dei quattro Conditional alla sola proposizione introduttiva: “se lavoro troppo...”, “se domani lavoro...”, “se lavorassi meno...” e “se avessi lavorato meno...”.
