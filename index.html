@@ -70,15 +70,17 @@ footer{color:var(--muted);font-size:12px;margin:20px 2px}.card-feedback{border-t
 .rule-help{position:relative;display:inline-flex;vertical-align:baseline;align-items:center;margin:0 2px}
 .rule-help-trigger{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;padding:0;border:1px solid #8b98ad;border-radius:50%;background:#fff;color:#526078;font:700 11px/1 system-ui,sans-serif;cursor:help}
 .rule-help-trigger:focus-visible{outline:3px solid #dce5ff;outline-offset:2px}.use-help{margin-left:4px}
-.rule-popover{display:none;position:absolute;z-index:50;left:50%;bottom:calc(100% + 9px);transform:translateX(-50%);width:min(310px,calc(100vw - 56px));padding:12px 14px;border:1px solid #d8deea;border-radius:11px;background:#fff;color:#344054;box-shadow:0 8px 26px rgba(20,35,70,.18);font-size:12px;line-height:1.45;text-align:left}
-.rule-popover:before{content:"";position:absolute;left:50%;top:100%;margin-left:-6px;border:6px solid transparent;border-top-color:#fff}
+.rule-popover{display:none;position:fixed;z-index:1000;left:12px;top:12px;bottom:auto;transform:none;width:min(310px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow-y:auto;overscroll-behavior:contain;padding:12px 14px;border:1px solid #d8deea;border-radius:11px;background:#fff;color:#344054;box-shadow:0 8px 26px rgba(20,35,70,.18);font-size:12px;line-height:1.45;text-align:left}
+.rule-popover:before{content:"";position:absolute;left:var(--tooltip-arrow-x,50%);transform:translateX(-50%);border:6px solid transparent}
+.rule-popover[data-placement="above"]:before{top:100%;border-top-color:#fff}
+.rule-popover[data-placement="below"]:before{bottom:100%;border-bottom-color:#fff}
 .rule-help:hover .rule-popover,.rule-help:focus-within .rule-popover{display:block}
 .rule-popover strong{display:block;margin-bottom:5px;color:#172033;font-size:12px}.rule-popover .tooltip-line{display:block;margin:2px 0}.rule-popover .irregular-verbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;row-gap:2px}.rule-popover .irregular-verbs .tooltip-line{margin:0;white-space:nowrap}.rule-popover .tooltip-line strong{display:inline;margin:0;color:#172033;font-size:inherit}.rule-popover .tooltip-or{display:block;margin:5px 0;color:#667085;font-style:italic}
 .rule-popover p{margin:0 0 6px}
 .rule-popover ol{margin:4px 0 0;padding-left:19px;columns:2;column-gap:18px}
 .rule-popover ol + strong{margin-top:12px}
 .rule-popover li{break-inside:avoid;margin:1px 0}
-@media(max-width:600px){.rule-popover{left:0;transform:none}.rule-popover:before{left:9px}}
+
 /* SEARCH-HIGHLIGHT FEATURE START */
 .search-highlight{background:#ffe58a;color:inherit;border-radius:3px;padding:0 1px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .rule-help.search-open .rule-popover{display:block}
@@ -124,7 +126,7 @@ footer{color:var(--muted);font-size:12px;margin:20px 2px}.card-feedback{border-t
 <body>
 <header>
   <div class="header-inner">
-    <h1>English Grammar Toolkit <span class="version">v2027.1.7</span></h1>
+    <h1>English Grammar Toolkit <span class="version">v2027.1.8</span></h1>
     <div class="header-tools"><div class="language-switch" role="group" aria-label="Choose language"><button type="button" class="language-button is-active" id="lang-en" aria-pressed="true" aria-label="English">🇬🇧</button><button type="button" class="language-button" id="lang-it" aria-pressed="false" aria-label="Italiano">🇮🇹</button></div></div>
   </div>
 </header>
@@ -233,26 +235,26 @@ footer{color:var(--muted);font-size:12px;margin:20px 2px}.card-feedback{border-t
 <h3>Quando si usa</h3><ul><li>Per indicare da quanto tempo un&#39;attività sarà in corso in un determinato momento futuro, mettendo in evidenza la durata fino a quel momento. <span class="rule-help use-help"><button class="rule-help-trigger" type="button" aria-label="Mostra un esempio in inglese">?</button><span class="rule-popover" role="tooltip"><strong>Esempio</strong><span class="tooltip-line">By next June, I will have been working here for five years.</span></span></span></li></ul>
 <h3>Indicatori temporali</h3><p>for, by, by then, by next June, by the end of</p>
 </div>
-</details><details class="card conditional" data-time="Condizionale / ipotesi" data-aspect="Conditional" data-text="zero conditional se lavoro troppo, mi stanco if + simple present, simple present fatti generalmente veri e regole scientifiche. abitudini o comportamenti che producono regolarmente lo stesso risultato. plants die if they don't get enough water. if i drink coffee late at night, i can't sleep. if, when (in senso generale)  ipotesi fatti">
-<summary><div class="cardhead"><div class="card-title-group"><div class="title-line"><h2>Zero Conditional</h2><div class="translation">In italiano: “se lavoro troppo, mi stanco”</div></div><div class="classification-values"><span class="tag">Abitudini e fatti</span><span class="tag">Ipotesi e condizioni</span></div></div></div></summary>
+</details><details class="card conditional" data-time="Condizionale / ipotesi" data-aspect="Conditional" data-text="zero conditional se lavoro troppo... if + simple present, simple present fatti generalmente veri e regole scientifiche. abitudini o comportamenti che producono regolarmente lo stesso risultato. plants die if they don't get enough water. if i drink coffee late at night, i can't sleep. if, when (in senso generale)  ipotesi fatti">
+<summary><div class="cardhead"><div class="card-title-group"><div class="title-line"><h2>Zero Conditional</h2><div class="translation">In italiano: “se lavoro troppo...”</div></div><div class="classification-values"><span class="tag">Abitudini e fatti</span><span class="tag">Ipotesi e condizioni</span></div></div></div></summary>
 <div class="cardbody"><h3>Struttura</h3><div class="formula">If + Simple Present, Simple Present</div>
 <h3>Quando si usa</h3><ul><li>Fatti generalmente veri e regole scientifiche. <span class="rule-help use-help"><button class="rule-help-trigger" type="button" aria-label="Mostra un esempio in inglese">?</button><span class="rule-popover" role="tooltip"><strong>Esempio</strong><span class="tooltip-line">Plants die if they don't get enough water.</span></span></span></li><li>Abitudini o comportamenti che producono regolarmente lo stesso risultato. <span class="rule-help use-help"><button class="rule-help-trigger" type="button" aria-label="Mostra un esempio in inglese">?</button><span class="rule-popover" role="tooltip"><strong>Esempio</strong><span class="tooltip-line">If I drink coffee late at night, I can't sleep.</span></span></span></li></ul>
 <h3>Indicatori temporali</h3><p>if, when (in senso generale)</p>
 </div>
-</details><details class="card conditional" data-time="Condizionale / ipotesi" data-aspect="Conditional" data-text="first conditional se domani lavoro, finirò più tardi if + simple present, will + verbo base per parlare di situazioni future considerate possibili e delle conseguenze che potrebbero verificarsi. if it rains, we will cancel the trip. if, unless; riferimento al futuro  ipotesi previsione futuro">
-<summary><div class="cardhead"><div class="card-title-group"><div class="title-line"><h2>First Conditional</h2><div class="translation">In italiano: “se domani lavoro, finirò più tardi”</div></div><div class="classification-values"><span class="tag">Previsioni e futuro</span><span class="tag">Ipotesi e condizioni</span></div></div></div></summary>
+</details><details class="card conditional" data-time="Condizionale / ipotesi" data-aspect="Conditional" data-text="first conditional se domani lavoro... if + simple present, will + verbo base per parlare di situazioni future considerate possibili e delle conseguenze che potrebbero verificarsi. if it rains, we will cancel the trip. if, unless; riferimento al futuro  ipotesi previsione futuro">
+<summary><div class="cardhead"><div class="card-title-group"><div class="title-line"><h2>First Conditional</h2><div class="translation">In italiano: “se domani lavoro...”</div></div><div class="classification-values"><span class="tag">Previsioni e futuro</span><span class="tag">Ipotesi e condizioni</span></div></div></div></summary>
 <div class="cardbody"><h3>Struttura</h3><div class="formula">If + Simple Present, will + verbo base</div>
 <h3>Quando si usa</h3><ul><li>Per parlare di situazioni future considerate possibili e delle conseguenze che potrebbero verificarsi. <span class="rule-help use-help"><button class="rule-help-trigger" type="button" aria-label="Mostra un esempio in inglese">?</button><span class="rule-popover" role="tooltip"><strong>Esempio</strong><span class="tooltip-line">If it rains tomorrow, we'll stay at home.</span></span></span></li></ul>
 <h3>Indicatori temporali</h3><p>if, unless; riferimento al futuro</p>
 </div>
-</details><details class="card conditional" data-time="Condizionale / ipotesi" data-aspect="Conditional" data-text="second conditional se lavorassi meno, avrei più tempo libero if + simple past, would + verbo base per parlare di situazioni ipotetiche o poco probabili nel presente o nel futuro, immaginando cosa accadrebbe in quelle circostanze. if i won the lottery, i would travel a lot. if, would  ipotesi">
-<summary><div class="cardhead"><div class="card-title-group"><div class="title-line"><h2>Second Conditional</h2><div class="translation">In italiano: “se lavorassi meno, avrei più tempo libero”</div></div><div class="classification-values"><span class="tag">Ipotesi e condizioni</span></div></div></div></summary>
+</details><details class="card conditional" data-time="Condizionale / ipotesi" data-aspect="Conditional" data-text="second conditional se lavorassi meno... if + simple past, would + verbo base per parlare di situazioni ipotetiche o poco probabili nel presente o nel futuro, immaginando cosa accadrebbe in quelle circostanze. if i won the lottery, i would travel a lot. if, would  ipotesi">
+<summary><div class="cardhead"><div class="card-title-group"><div class="title-line"><h2>Second Conditional</h2><div class="translation">In italiano: “se lavorassi meno...”</div></div><div class="classification-values"><span class="tag">Ipotesi e condizioni</span></div></div></div></summary>
 <div class="cardbody"><h3>Struttura</h3><div class="formula">If + Simple Past, would + verbo base</div>
 <h3>Quando si usa</h3><ul><li>Per parlare di situazioni ipotetiche o poco probabili nel presente o nel futuro, immaginando cosa accadrebbe in quelle circostanze. <span class="rule-help use-help"><button class="rule-help-trigger" type="button" aria-label="Mostra un esempio in inglese">?</button><span class="rule-popover" role="tooltip"><strong>Esempio</strong><span class="tooltip-line">If I had more free time, I would learn to play the piano.</span></span></span></li></ul>
 <h3>Indicatori temporali</h3><p>if, would</p>
 </div>
-</details><details class="card conditional" data-time="Condizionale / ipotesi" data-aspect="Conditional" data-text="third conditional se avessi lavorato meno, avrei avuto più tempo libero if + past perfect, would have + participio passato situazioni irreali nel passato; spesso esprime rimpianto o una conseguenza alternativa. if you had studied, you would have passed the exam. if, would have, could have  ipotesi passato">
-<summary><div class="cardhead"><div class="card-title-group"><div class="title-line"><h2>Third Conditional</h2><div class="translation">In italiano: “se avessi lavorato meno, avrei avuto più tempo libero”</div></div><div class="classification-values"><span class="tag">Ipotesi e condizioni</span></div></div></div></summary>
+</details><details class="card conditional" data-time="Condizionale / ipotesi" data-aspect="Conditional" data-text="third conditional se avessi lavorato meno... if + past perfect, would have + participio passato situazioni irreali nel passato; spesso esprime rimpianto o una conseguenza alternativa. if you had studied, you would have passed the exam. if, would have, could have  ipotesi passato">
+<summary><div class="cardhead"><div class="card-title-group"><div class="title-line"><h2>Third Conditional</h2><div class="translation">In italiano: “se avessi lavorato meno...”</div></div><div class="classification-values"><span class="tag">Ipotesi e condizioni</span></div></div></div></summary>
 <div class="cardbody"><h3>Struttura</h3><div class="formula">If + Past Perfect, would have + participio passato</div>
 <h3>Quando si usa</h3><ul><li>Per parlare di situazioni ipotetiche e irreali nel passato, immaginando quale sarebbe stato il risultato se le cose fossero andate diversamente. <span class="rule-help use-help"><button class="rule-help-trigger" type="button" aria-label="Mostra un esempio in inglese">?</button><span class="rule-popover" role="tooltip"><strong>Esempio</strong><span class="tooltip-line">If I had left earlier, I wouldn't have missed the train.</span></span></span></li></ul>
 <h3>Indicatori temporali</h3><p>if, would have, could have</p>
@@ -290,10 +292,10 @@ const dataIt = [
 {n:"Past Perfect",it:"avevo lavorato",time:"Passato",temporalRefs:[],aspect:"Perfect",formula:"Soggetto + had + participio passato",uses:["Per indicare un'azione avvenuta prima di un altro momento o evento passato, espresso nella frase o ricavabile dal contesto."],examples:["When I arrived, the film had already started.","She was happy because she had passed the exam."],signals:"already, just, never, not yet, before, by the time",note:"Il Past Perfect non richiede necessariamente che nella stessa frase sia presente un altro verbo al Past Simple: è sufficiente che il riferimento temporale passato sia chiaro dal contesto.",tags:["completamento"]},
 {n:"Past Perfect Continuous",it:"stavo lavorando da…",time:"Passato",temporalRefs:[],aspect:"Perfect Continuous",formula:"Soggetto + had + been + verbo -ing",uses:["Attività iniziate prima di un determinato momento passato e ancora in corso in quel momento, con particolare attenzione alla durata.","Attività terminate poco prima di un determinato momento passato, i cui effetti o le cui conseguenze erano ancora visibili in quel momento."],examples:["They had been waiting for an hour when the bus finally arrived.","He was tired because he had been working all night."],signals:"for, since, all day, all morning, how long?",tags:["in corso","durata"]},
 {n:"Future Perfect Continuous",it:"starò lavorando da…",time:"Futuro",temporalRefs:[],aspect:"Perfect Continuous",formula:"Soggetto + will + have + been + verbo -ing",uses:["Per indicare da quanto tempo un'attività sarà in corso in un determinato momento futuro, mettendo in evidenza la durata fino a quel momento."],examples:["By next June, I will have been working here for five years."],signals:"for, by, by then, by next June, by the end of",tags:["durata","in corso","futuro"]},
-{n:"Zero Conditional",it:"se lavoro troppo, mi stanco",time:"Condizionale / ipotesi",temporalRefs:["Presente"],aspect:"Conditional",formula:"If + Simple Present, Simple Present",uses:["Fatti generalmente veri e regole scientifiche.","Abitudini o comportamenti che producono regolarmente lo stesso risultato."],examples:["Plants die if they don't get enough water.","If I drink coffee late at night, I can't sleep."],signals:"if, when (in senso generale)",tags:["ipotesi","fatti"]},
-{n:"First Conditional",it:"se domani lavoro, finirò più tardi",time:"Condizionale / ipotesi",temporalRefs:["Futuro"],aspect:"Conditional",formula:"If + Simple Present, will + verbo base",uses:["Per parlare di situazioni future considerate possibili e delle conseguenze che potrebbero verificarsi."],examples:["If it rains, we will cancel the trip."],signals:"if, unless; riferimento al futuro",tags:["ipotesi","previsione","futuro"]},
-{n:"Second Conditional",it:"se lavorassi meno, avrei più tempo libero",time:"Condizionale / ipotesi",temporalRefs:["Presente","Futuro"],aspect:"Conditional",formula:"If + Simple Past, would + verbo base",uses:["Per parlare di situazioni ipotetiche o poco probabili nel presente o nel futuro, immaginando cosa accadrebbe in quelle circostanze."],examples:["If I won the lottery, I would travel a lot."],signals:"if, would",tags:["ipotesi"]},
-{n:"Third Conditional",it:"se avessi lavorato meno, avrei avuto più tempo libero",time:"Condizionale / ipotesi",temporalRefs:["Passato"],aspect:"Conditional",formula:"If + Past Perfect, would have + participio passato",uses:["Per parlare di situazioni ipotetiche e irreali nel passato, immaginando quale sarebbe stato il risultato se le cose fossero andate diversamente."],examples:["If you had studied, you would have passed the exam."],signals:"if, would have, could have",tags:["ipotesi","passato"]}
+{n:"Zero Conditional",it:"se lavoro troppo...",time:"Condizionale / ipotesi",temporalRefs:["Presente"],aspect:"Conditional",formula:"If + Simple Present, Simple Present",uses:["Fatti generalmente veri e regole scientifiche.","Abitudini o comportamenti che producono regolarmente lo stesso risultato."],examples:["Plants die if they don't get enough water.","If I drink coffee late at night, I can't sleep."],signals:"if, when (in senso generale)",tags:["ipotesi","fatti"]},
+{n:"First Conditional",it:"se domani lavoro...",time:"Condizionale / ipotesi",temporalRefs:["Futuro"],aspect:"Conditional",formula:"If + Simple Present, will + verbo base",uses:["Per parlare di situazioni future considerate possibili e delle conseguenze che potrebbero verificarsi."],examples:["If it rains, we will cancel the trip."],signals:"if, unless; riferimento al futuro",tags:["ipotesi","previsione","futuro"]},
+{n:"Second Conditional",it:"se lavorassi meno...",time:"Condizionale / ipotesi",temporalRefs:["Presente","Futuro"],aspect:"Conditional",formula:"If + Simple Past, would + verbo base",uses:["Per parlare di situazioni ipotetiche o poco probabili nel presente o nel futuro, immaginando cosa accadrebbe in quelle circostanze."],examples:["If I won the lottery, I would travel a lot."],signals:"if, would",tags:["ipotesi"]},
+{n:"Third Conditional",it:"se avessi lavorato meno...",time:"Condizionale / ipotesi",temporalRefs:["Passato"],aspect:"Conditional",formula:"If + Past Perfect, would have + participio passato",uses:["Per parlare di situazioni ipotetiche e irreali nel passato, immaginando quale sarebbe stato il risultato se le cose fossero andate diversamente."],examples:["If you had studied, you would have passed the exam."],signals:"if, would have, could have",tags:["ipotesi","passato"]}
 ];
 // ============================================================
 // DATA: ENGLISH CONTENT AND LOCALIZATION
@@ -1131,6 +1133,60 @@ document.getElementById('modal-content-root').addEventListener('click', event =>
   const details=summary && summary.parentElement;
   if(details && details.hasAttribute('data-search-auto-open')) details.removeAttribute('data-search-auto-open');
 });
+
+// ============================================================
+// VIEWPORT-AWARE TOOLTIP POSITIONING
+// ============================================================
+function positionRuleTooltip(help) {
+  const popover = help && help.querySelector('.rule-popover');
+  const trigger = help && (help.querySelector('.rule-help-trigger') || help);
+  if (!popover || !trigger) return;
+  const anchor = trigger.getBoundingClientRect();
+  const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
+  const viewportHeight = window.innerHeight;
+  const margin = 12;
+  const gap = 9;
+  popover.style.left = margin + 'px';
+  popover.style.top = margin + 'px';
+  popover.style.maxHeight = Math.max(80, viewportHeight - margin * 2) + 'px';
+  const size = popover.getBoundingClientRect();
+  const width = size.width;
+  const height = size.height;
+  const left = Math.max(margin, Math.min(anchor.left + anchor.width / 2 - width / 2, viewportWidth - width - margin));
+  const fitsAbove = anchor.top - height - gap >= margin;
+  const fitsBelow = anchor.bottom + height + gap <= viewportHeight - margin;
+  let top;
+  let placement;
+  if (fitsAbove || (!fitsBelow && anchor.top > viewportHeight / 2)) {
+    top = anchor.top - height - gap;
+    placement = 'above';
+  } else {
+    top = anchor.bottom + gap;
+    placement = 'below';
+  }
+  top = Math.max(margin, Math.min(top, viewportHeight - height - margin));
+  popover.style.left = left + 'px';
+  popover.style.top = top + 'px';
+  popover.dataset.placement = placement;
+  const arrowX = Math.max(14, Math.min(anchor.left + anchor.width / 2 - left, width - 14));
+  popover.style.setProperty('--tooltip-arrow-x', arrowX + 'px');
+}
+function positionVisibleRuleTooltips() {
+  document.querySelectorAll('.rule-help').forEach(help => {
+    const popover = help.querySelector('.rule-popover');
+    if (popover && window.getComputedStyle(popover).display !== 'none') positionRuleTooltip(help);
+  });
+}
+document.addEventListener('pointerover', event => {
+  const help = event.target.closest && event.target.closest('.rule-help');
+  if (help && !help.contains(event.relatedTarget)) requestAnimationFrame(() => positionRuleTooltip(help));
+});
+document.addEventListener('focusin', event => {
+  const help = event.target.closest && event.target.closest('.rule-help');
+  if (help) requestAnimationFrame(() => positionRuleTooltip(help));
+});
+window.addEventListener('resize', positionVisibleRuleTooltips);
+window.addEventListener('scroll', positionVisibleRuleTooltips, true);
 
 // ============================================================
 // LANGUAGE, TABS AND RESPONSIVE DISCLOSURES
