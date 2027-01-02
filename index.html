@@ -70,7 +70,7 @@ footer{color:var(--muted);font-size:12px;margin:20px 2px}.card-feedback{border-t
 .rule-help{position:relative;display:inline-flex;vertical-align:baseline;align-items:center;margin:0 2px}
 .rule-help-trigger{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;padding:0;border:1px solid #8b98ad;border-radius:50%;background:#fff;color:#526078;font:700 11px/1 system-ui,sans-serif;cursor:help}
 .rule-help-trigger:focus-visible{outline:3px solid #dce5ff;outline-offset:2px}.use-help{margin-left:4px}
-.rule-popover{display:none;position:fixed;z-index:1000;left:12px;top:12px;bottom:auto;transform:none;width:min(310px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow-y:auto;overscroll-behavior:contain;padding:12px 14px;border:1px solid #d8deea;border-radius:11px;background:#fff;color:#344054;box-shadow:0 8px 26px rgba(20,35,70,.18);font-size:12px;line-height:1.45;text-align:left}
+.rule-popover{display:none;position:fixed;z-index:1000;left:12px;top:12px;bottom:auto;transform:none;width:min(310px,calc(100vw - 24px));max-height:none;overflow-y:visible;overscroll-behavior:auto;padding:12px 14px;border:1px solid #d8deea;border-radius:11px;background:#fff;color:#344054;box-shadow:0 8px 26px rgba(20,35,70,.18);font-size:12px;line-height:1.45;text-align:left}
 .rule-popover:before{content:"";position:absolute;left:var(--tooltip-arrow-x,50%);transform:translateX(-50%);border:6px solid transparent}
 .rule-popover[data-placement="above"]:before{top:100%;border-top-color:#fff}
 .rule-popover[data-placement="below"]:before{bottom:100%;border-bottom-color:#fff}
@@ -126,7 +126,7 @@ footer{color:var(--muted);font-size:12px;margin:20px 2px}.card-feedback{border-t
 <body>
 <header>
   <div class="header-inner">
-    <h1>English Grammar Toolkit <span class="version">v2027.1.8</span></h1>
+    <h1>English Grammar Toolkit <span class="version">v2027.1.9</span></h1>
     <div class="header-tools"><div class="language-switch" role="group" aria-label="Choose language"><button type="button" class="language-button is-active" id="lang-en" aria-pressed="true" aria-label="English">🇬🇧</button><button type="button" class="language-button" id="lang-it" aria-pressed="false" aria-label="Italiano">🇮🇹</button></div></div>
   </div>
 </header>
