@@ -1,5 +1,10 @@
 # Changelog
 
+## v2027.1.14
+- Adjusted the separate `used to` explanation to align with the text of the third Simple Past bullet, while remaining on a new line without a bullet marker.
+- Updated the visible version and synchronized the versioned HTML file with `index.html`.
+- Verified JavaScript syntax and file identity; a full visual browser test was not performed.
+
 ## v2027.1.13
 - Separated the third Simple Past use case from the explanation of `used to + base verb`.
 - Kept the Simple Past example (`played`) in the first tooltip and added a second question-mark tooltip for the `used to` example.
