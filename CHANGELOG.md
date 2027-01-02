@@ -1,5 +1,12 @@
 # Changelog
 
+## v2027.1.13
+- Separated the third Simple Past use case from the explanation of `used to + base verb`.
+- Kept the Simple Past example (`played`) in the first tooltip and added a second question-mark tooltip for the `used to` example.
+- Placed the explanatory sentence on a normal new line, without a bullet or indentation.
+- Updated the visible version and synchronized the versioned HTML file with `index.html`.
+- Verified JavaScript syntax and key content; a full visual browser test was not performed.
+
 ## v2027.1.12
 - Moved the explanation of `used to + base verb` into the third Simple Past use case, in both English and Italian.
 - Moved the `used to` example into that use case’s question-mark tooltip.
