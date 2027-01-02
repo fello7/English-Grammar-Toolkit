@@ -5,6 +5,13 @@ Il progetto usa una numerazione progressiva nel formato `v2027.1.N`.
 
 ## [Unreleased] — branch `development`
 
+## v2027.1.5 — in preparazione
+
+- Ampliato il tooltip del Simple Past da 30 a 40 verbi irregolari comuni, in inglese e italiano.
+- Disposti i 40 esempi su due colonne per rendere il tooltip più compatto e leggibile.
+- Verifiche previste: sintassi JavaScript, presenza dei 40 verbi in entrambe le lingue e coerenza tra `index.html` e file versionato.
+
+
 - Avviata una struttura di lavoro più sicura: le modifiche future vengono preparate sul branch `development` e pubblicate su `main` solo dopo le verifiche.
 - Aggiunta la specifica funzionale del progetto in `PROJECT_SPEC.md`.
 - Nessuna modifica al codice dell'applicazione in questa attività.
