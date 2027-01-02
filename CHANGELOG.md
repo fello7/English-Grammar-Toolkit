@@ -5,6 +5,13 @@ Il progetto usa una numerazione progressiva nel formato `v2027.1.N`.
 
 ## [Unreleased] — branch `development`
 
+## v2027.1.8 — in preparazione
+
+- Ridotti gli equivalenti italiani dei quattro Conditional alla sola proposizione introduttiva: “se lavoro troppo...”, “se domani lavoro...”, “se lavorassi meno...” e “se avessi lavorato meno...”.
+- Reso dinamico il posizionamento dei tooltip: apertura sopra o sotto in base allo spazio disponibile, allineamento orizzontale entro i margini della finestra e altezza massima con scorrimento interno quando necessario.
+- Aggiunto il riposizionamento al ridimensionamento e allo scorrimento della pagina, mantenendo il comportamento utilizzabile anche tramite focus da tastiera e touch.
+- Verificata la sintassi JavaScript e la presenza delle quattro formulazioni aggiornate. Il test visuale completo in browser resta da eseguire.
+
 ## v2027.1.7 — in preparazione
 
 - Spostati gli esempi delle regole del Simple Present e della formazione in -ing nei tooltip attivati dall'icona `?`, mantenendo nel box principale le regole sintetiche.
