@@ -5,6 +5,12 @@ Il progetto usa una numerazione progressiva nel formato `v2027.1.N`.
 
 ## [Unreleased] — branch `development`
 
+## v2027.1.10 — produzione
+
+- Sostituito il primo esempio del tooltip del Simple Future con un breve scambio realistico: “Are you going to the cinema tonight? Great! I'll come with you.” L'esempio mostra una decisione presa sul momento, espressa con `will`.
+- Aggiornati indicatore versione e nome del file HTML versionato.
+- Verificata la sintassi JavaScript e la coerenza tra `index.html` e file versionato. Il test visuale completo in browser reale resta da eseguire.
+
 ## v2027.1.9 — produzione
 
 - Rimossa l'altezza massima e lo scorrimento interno dai tooltip: l'altezza ora segue il contenuto e non viene mostrata alcuna barra di scorrimento.
