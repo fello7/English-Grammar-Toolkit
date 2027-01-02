@@ -1,5 +1,9 @@
 # Changelog
 
+## v2027.1.11
+- Fixed the Simple Future tooltip: it now displays the cinema dialogue on two separate lines, matching the updated example in the static markup.
+- Removed the outdated “The phone is ringing. I'll answer it.” example from the Simple Future example data.
+
 Tutte le modifiche rilevanti a **English Grammar Toolkit** vengono documentate qui.
 Il progetto usa una numerazione progressiva nel formato `v2027.1.N`.
 
