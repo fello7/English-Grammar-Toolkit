@@ -5,13 +5,20 @@ Il progetto usa una numerazione progressiva nel formato `v2027.1.N`.
 
 ## [Unreleased] — branch `development`
 
-## v2027.1.6 — produzione
+## v2027.1.7 — produzione
+
+- Spostati gli esempi delle regole del Simple Present e della formazione in -ing nei tooltip attivati dall'icona `?`, mantenendo nel box principale le regole sintetiche.
+- Ampliati gli esempi nei tooltip per entrambe le lingue.
+- Verificata la sintassi JavaScript, il rendering HTML generato dalle due funzioni, la presenza di 6 tooltip Simple Present e 8 tooltip Present Continuous per entrambe le lingue, e la coerenza tra `index.html` e file versionato.
+- Nota di verifica: non è stato eseguito un test visuale completo in un browser reale.
+
+
+## v2027.1.6 — in preparazione
 
 - Semplificato il titolo del tooltip dei verbi irregolari in “Common irregular verbs”, rimuovendo il conteggio anche dall'etichetta accessibile.
 - Riorganizzate in elenchi puntati le spiegazioni sulla terza persona singolare del Simple Present e sulla formazione della forma in -ing, in inglese e italiano.
 - Aggiornato il disclaimer in entrambe le lingue: “alcuni aspetti della grammatica inglese” e “questo strumento”.
-- Verificata la sintassi JavaScript, le versioni inglese e italiana, i titoli del tooltip e la coerenza tra `index.html` e file versionato.
-- Nota di verifica: non è stato eseguito un test visuale completo in un browser reale.
+- Verifiche previste: sintassi JavaScript, contenuti aggiornati, versioni linguistiche e coerenza tra `index.html` e file versionato.
 
 
 ## v2027.1.5 — produzione
