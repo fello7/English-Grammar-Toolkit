@@ -5,6 +5,13 @@ Il progetto usa una numerazione progressiva nel formato `v2027.1.N`.
 
 ## [Unreleased] — branch `development`
 
+## v2027.1.7 — in preparazione
+
+- Spostati gli esempi delle regole del Simple Present e della formazione in -ing nei tooltip attivati dall'icona `?`, mantenendo nel box principale le regole sintetiche.
+- Ampliati gli esempi nei tooltip per entrambe le lingue.
+- Verifiche previste: sintassi JavaScript, contenuto dei tooltip, esempi e coerenza tra `index.html` e file versionato.
+
+
 ## v2027.1.6 — in preparazione
 
 - Semplificato il titolo del tooltip dei verbi irregolari in “Common irregular verbs”, rimuovendo il conteggio anche dall'etichetta accessibile.
