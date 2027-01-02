@@ -1,5 +1,10 @@
 # Changelog
 
+## v2027.1.15
+- Fixed the Simple Past `used to` paragraph indentation using a selector with sufficient CSS specificity, so its left offset is no longer overridden by the general `.card p` rule.
+- Updated the visible version and synchronized the versioned HTML file with `index.html`.
+- Verified the CSS selector, JavaScript syntax, and exact identity of the two HTML files; a full visual browser test was not performed.
+
 ## v2027.1.14
 - Adjusted the separate `used to` explanation to align with the text of the third Simple Past bullet, while remaining on a new line without a bullet marker.
 - Updated the visible version and synchronized the versioned HTML file with `index.html`.
