@@ -1,0 +1,40 @@
+# Changelog
+
+Tutte le modifiche rilevanti a **English Grammar Toolkit** vengono documentate qui.
+Il progetto usa una numerazione progressiva nel formato `v2027.1.N`.
+
+## [Unreleased] — branch `development`
+
+- Avviata una struttura di lavoro più sicura: le modifiche future vengono preparate sul branch `development` e pubblicate su `main` solo dopo le verifiche.
+- Aggiunta la specifica funzionale del progetto in `PROJECT_SPEC.md`.
+- Nessuna modifica al codice dell'applicazione in questa attività.
+
+## v2027.1.4 — produzione
+
+- Corretto un errore di sintassi JavaScript nella funzione di approfondimento del Simple Past, che impediva l'esecuzione dello script.
+- Verificata la sintassi JavaScript e confrontati `index.html` e il file HTML versionato: i contenuti risultano identici.
+- Verificata la presenza dei tre filtri e della logica di apertura delle schede su desktop.
+- Nota di verifica: non è stato eseguito un test visuale completo in un browser reale.
+
+## v2027.1.3
+
+- Estesa la guida sulla formazione del Simple Past con esempi per `love`, `smoke`, `stop`, `prefer`, `permit`, `offer`, `travel`, `play` e `study`.
+- Ampliato il tooltip dei verbi irregolari con 30 verbi di uso frequente.
+- Chiarita la differenza tra le grafie britannica e americana di `travelled/traveled`.
+
+## v2027.1.2
+
+- Introdotta una guida sulla formazione del Simple Past: verbi regolari, variazioni ortografiche, raddoppiamento della consonante, verbi irregolari e uso di `did/didn't`.
+- Aggiunte note separate per il verbo `to be`.
+
+## Regole di rilascio
+
+1. Recuperare sempre l'ultima versione da GitHub; non partire da copie locali non verificate.
+2. Preparare le modifiche su `development`, mantenendo `main` come versione pubblicata.
+3. Fare modifiche circoscritte e non rimuovere funzionalità consolidate senza approvazione esplicita.
+4. Prima della pubblicazione verificare almeno sintassi JavaScript, filtri, ricerca, cambio lingua, schede desktop/mobile, contenuti, disclaimer e crediti.
+5. Quando cambia l'HTML, incrementare sia la versione visibile sia il nome del file versionato; aggiornare anche `index.html`.
+6. Verificare che `index.html` e il file HTML versionato siano identici.
+7. Aggiornare questo changelog con le modifiche effettivamente realizzate e i test realmente eseguiti.
+8. Pubblicare su `main` solo dopo la revisione della versione preparata su `development`.
+
