@@ -3,7 +3,14 @@
 Tutte le modifiche rilevanti a **English Grammar Toolkit** vengono documentate qui.
 Il progetto usa una numerazione progressiva nel formato `v2027.1.N`.
 
-## [Unreleased] — branch `development`
+## [Unreleased] — branch `release/v2027.1.8`
+
+## v2027.1.8 — in preparazione
+
+- Ridotti gli equivalenti italiani dei quattro Conditional alla sola proposizione introduttiva: “se lavoro troppo...”, “se domani lavoro...”, “se lavorassi meno...” e “se avessi lavorato meno...”.
+- Reso dinamico il posizionamento dei tooltip: apertura sopra o sotto in base allo spazio disponibile, allineamento orizzontale entro i margini della finestra e altezza massima con scorrimento interno quando necessario.
+- Aggiunto il riposizionamento al ridimensionamento e allo scorrimento della pagina, mantenendo il comportamento utilizzabile anche tramite focus da tastiera e touch.
+- Verificata la sintassi JavaScript e la presenza delle quattro formulazioni aggiornate. Il test visuale completo in browser resta da eseguire.
 
 ## v2027.1.7 — produzione
 
