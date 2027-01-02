@@ -5,6 +5,15 @@ Il progetto usa una numerazione progressiva nel formato `v2027.1.N`.
 
 ## [Unreleased] — branch `development`
 
+## v2027.1.6 — produzione
+
+- Semplificato il titolo del tooltip dei verbi irregolari in “Common irregular verbs”, rimuovendo il conteggio anche dall'etichetta accessibile.
+- Riorganizzate in elenchi puntati le spiegazioni sulla terza persona singolare del Simple Present e sulla formazione della forma in -ing, in inglese e italiano.
+- Aggiornato il disclaimer in entrambe le lingue: “alcuni aspetti della grammatica inglese” e “questo strumento”.
+- Verificata la sintassi JavaScript, le versioni inglese e italiana, i titoli del tooltip e la coerenza tra `index.html` e file versionato.
+- Nota di verifica: non è stato eseguito un test visuale completo in un browser reale.
+
+
 ## v2027.1.5 — produzione
 
 - Ampliato il tooltip del Simple Past da 30 a 40 verbi irregolari comuni, in inglese e italiano.
