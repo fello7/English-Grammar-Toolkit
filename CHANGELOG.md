@@ -1,5 +1,12 @@
 # Changelog
 
+## v2027.1.12
+- Moved the explanation of `used to + base verb` into the third Simple Past use case, in both English and Italian.
+- Moved the `used to` example into that use case’s question-mark tooltip.
+- Removed the separate `used to` paragraph from the Simple Past useful-note area.
+- Updated the visible version and synchronized the versioned HTML file with `index.html`.
+- Verified JavaScript syntax and key content; a full visual browser test was not performed.
+
 ## v2027.1.11
 - Fixed the Simple Future tooltip: it now displays the cinema dialogue on two separate lines, matching the updated example in the static markup.
 - Removed the outdated “The phone is ringing. I'll answer it.” example from the Simple Future example data.
